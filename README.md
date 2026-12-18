@@ -1,2 +1,15 @@
-# frfeffefef
-fefefefefefe1
+# Visual Client (Fabric 1.21.11)
+
+Управление: правый Shift открывает меню, C (удерживать) включает зум. Клавиши меняются в настройках управления.
+
+## Сборка на своём ПК
+1. Установите JDK 21 и Gradle 9.2+ (или откройте папку в IntelliJ IDEA).
+2. В папке проекта выполните `gradle build`.
+3. Возьмите `build/libs/visualclient-1.0.0.jar` (не `-sources`).
+
+## Сборка через GitHub (без установки)
+1. Создайте репозиторий и загрузите содержимое этой папки, включая `.github`.
+2. Вкладка Actions, запуск `build`, скачайте артефакт `visualclient`.
+
+## Установка
+Fabric Loader для 1.21.11 + Fabric API, затем jar в `.minecraft/mods`.
